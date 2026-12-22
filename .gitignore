@@ -1,0 +1,6 @@
+# local ignores - callum-c85
+*.db
+*.sqlite
+tmp/
+*.bak
+.DS_Store
